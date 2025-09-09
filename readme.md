@@ -121,7 +121,7 @@ python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
 
 ---
 
-\n## 👤 Author
+## 👤 Author
 **Anshu Priya**  
 
 📧 [anshupriyadnr06@gmail.com](mailto:anshupriyadnr06@gmail.com)  
