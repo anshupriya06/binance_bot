@@ -55,10 +55,10 @@ pip install -r requirements.txt
 
 ## ▶️ Usage
 
-- Run the bot with required arguments:
+Run the bot with the following command:
 
-- python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
-
+```bash
+python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
 
 ---
 
