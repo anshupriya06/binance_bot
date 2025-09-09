@@ -59,7 +59,7 @@ Run the bot with the following command:
 
 ```bash
 python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
-
+```
 ---
 
 ## Arguments:
