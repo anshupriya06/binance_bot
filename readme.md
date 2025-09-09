@@ -20,8 +20,8 @@ It allows placing **Market, Limit, and TWAP orders** with logging, error handlin
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/crypto-trading-bot-testnet.git
-   cd crypto-trading-bot-testnet
+   git clone https://github.com/anshupriya06/binance_bot
+   cd binance_bot
 
 Create a virtual environment (optional but recommended):
 
@@ -34,28 +34,35 @@ Install dependencies:
 
 pip install -r requirements.txt
 
-🔑 Setup
+---
 
-Register a Binance Futures Testnet account:
-👉 https://testnet.binancefuture.com
+## 🔑 Setup
 
-Generate your API Key & Secret from the testnet dashboard.
+- Register a Binance Futures Testnet account:
+   👉 [Binance Futures Testnet](https://testnet.binancefuture.com)
 
-Create a .env file in the project root and add your keys:
+- Generate your API Key & Secret from the testnet dashboard.
 
-API_KEY=your_testnet_api_key_here
-API_SECRET=your_testnet_secret_here
+- Create a .env file in the project root and add your keys:
+
+- API_KEY=your_testnet_api_key_here
+- API_SECRET=your_testnet_secret_here
 
 
-⚠️ Important: Never share your API keys or commit .env to GitHub.
+-⚠️ Important: Never share your API keys or commit .env to GitHub.
 
-▶️ Usage
+---
 
-Run the bot with required arguments:
+## ▶️ Usage
 
+Run the bot with the following command:
+
+```bash
 python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
+```
+---
 
-Arguments:
+## Arguments
 
 --symbol → Trading pair (e.g., BTCUSDT, ETHUSDT)
 
@@ -69,45 +76,53 @@ Arguments:
 
 --slices & --interval → (For TWAP orders)
 
-Examples:
+---
 
-Market Buy:
+## Examples
 
-python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
+- Market Buy:
 
-
-Limit Sell:
-
-python binance_bot.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 30000
+   - python binance_bot.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
 
 
-TWAP Buy:
+- Limit Sell:
 
-python binance_bot.py --symbol BTCUSDT --side BUY --type TWAP --quantity 0.01 --slices 5 --interval 10
-
-📊 Logs
-
-All requests, responses, and errors are logged in:
-
-binance_bot.log
+   - python binance_bot.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 30000
 
 
-Example:
+- TWAP Buy:
 
-INFO    | Placing order: BTCUSDT BUY MARKET qty=0.001
-INFO    | Response: {"symbol":"BTCUSDT","orderId":12345,"status":"FILLED"}
+   - python binance_bot.py --symbol BTCUSDT --side BUY --type TWAP --quantity 0.01 
+   --slices 5 --interval 10
+ 
+---
 
-📌 Notes
+## 📊 Logs
 
-This bot is for educational and testing purposes only.
+- All requests, responses, and errors are logged in:
 
-It works only on the Binance Testnet (not mainnet).
+- binance_bot.log
 
-Do not use real funds.
 
-👤 Author
+- Example:
 
-Anshu Priya
-📧 anshupriyadnr06@gmail.com
+- INFO    | Placing order: BTCUSDT BUY MARKET qty=0.001
+- INFO    | Response: {"symbol":"BTCUSDT","orderId":12345,"status":"FILLED"}
 
-🔗 LinkedIn
+---
+ 
+## 📌 Notes
+
+- This bot is for educational and testing purposes only.
+
+- It works only on the Binance Testnet (not mainnet).
+
+- Do not use real funds.
+
+---
+
+\n## 👤 Author
+**Anshu Priya**  
+
+📧 [anshupriyadnr06@gmail.com](mailto:anshupriyadnr06@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/anshu-priya06/)  
